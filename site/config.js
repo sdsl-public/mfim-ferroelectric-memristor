@@ -19,6 +19,9 @@
     copyrightOrganization: 'Semiconductor Device and System Laboratory',
     copyrightYear: '2026–2027',
     timezone: 'Asia/Seoul',
+    // Header Google Drive button. Replace with your project's Drive folder URL.
+    // Use null to hide the button. This URL is public; Drive permissions are separate.
+    googleDriveUrl: 'https://drive.google.com/',
     // Add public participants as {name: 'Name', role: 'Role'}.
     projectTeam: [],
     // Public website links shown below the three status/update panels.
