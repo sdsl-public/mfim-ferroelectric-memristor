@@ -19,8 +19,8 @@
     copyrightOrganization: 'Semiconductor Device and System Laboratory',
     copyrightYear: '2026–2027',
     timezone: 'Asia/Seoul',
-    // Header Google Drive button. Replace with your project's Drive folder URL.
-    // Use null to hide the button. This URL is public; Drive permissions are separate.
+    // Fallback Drive URL; Actions Repository Variable GOOGLE_DRIVE_URL takes priority.
+    // Set variable OFF to hide the button. Without a variable, use this public fallback (null hides it).
     googleDriveUrl: 'https://drive.google.com/',
     // Add public participants as {name: 'Name', role: 'Role'}.
     projectTeam: [],
